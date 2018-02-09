@@ -26,6 +26,8 @@ sudo pip install cutadapt
 * Next we want to install [Usearch](https://www.drive5.com/usearch/manual/install.html) and [Vsearch v2.6.2](https://github.com/torognes/vsearch/releases) which can be downloaded as already compiled programs. The 32 bit version of usearch is free, but you have to [register](https://www.drive5.com/usearch/download.html) on the website (the download link will be provided to you per mail). However, you have to move them to a folder to make them executable from the Terminal ([path variable](https://en.wikipedia.org/wiki/PATH_(variable))). You might need to change the file permissions, and also change the file name to Usearch / Vserch.
 Rename the usearch file to "usearch" and move it e.g. to the folder "/usr/local/bin/". Make sure you give the system permission to run the file by typing in the Terminal:
 ```
+cd path/to/usearch/file/on/your/computer
+sudo mv usearch /usr/local/bin
 chmod +x /usr/local/bin/usearch
 ```
 The same has to be done for vsearch. You can check if all programs are installed correctly by typing `vsearch`, `usearch` or `cutadapt in the terminal.
