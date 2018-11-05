@@ -1,9 +1,9 @@
 Welcome to the Metabarcoding_Workshop wiki! Please make sure to install the following software on your Mac or Linux system.
 
 **1)** The following software comes as pr complied packages and does not have to be installed via the command line. Download the app and place it into your applications folder. Any of the latest versions should be fine, does not have to be the exact version noted here.
-* [Geneious v10.0.5](https://www.geneious.com/download/). The normal base version will work, but feel free to activate the 14-day trial version before the course if you want to edit and export sequence data.
-* [Google Chrome v63.0.3239.132](https://www.google.com/chrome/)
-* [R v3.4.3](https://cran.uni-muenster.de/) and/or [R studio v1.1.423](https://www.rstudio.com/products/rstudio/download/). We will be using the base R version on Mac, but anything with a graphical user interface should work.
+* [Geneious](https://www.geneious.com/download/). The normal base version will work, but feel free to activate the 14-day trial version before the course if you want to edit and export sequence data.
+* [Google Chrome](https://www.google.com/chrome/)
+* [R](https://cran.uni-muenster.de/) and/or [R studio](https://www.rstudio.com/products/rstudio/download/). We will be using the base R version on Mac, but anything with a graphical user interface should work.
 
 **2)** Follow the instructions in the installation instructions in the [JAMP wiki](https://github.com/VascoElbrecht/JAMP/wiki/1.-Installing-JAMP)!
 
